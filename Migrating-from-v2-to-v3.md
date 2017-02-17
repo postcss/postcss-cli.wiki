@@ -76,4 +76,4 @@ module.exports = function (ctx) {
 }
 ```
 
-_<--add link to `context` reference here-->_
+More info on `context`: https://github.com/postcss/postcss-cli/tree/develop#context
