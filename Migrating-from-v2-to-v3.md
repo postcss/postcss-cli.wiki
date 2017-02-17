@@ -1,4 +1,4 @@
-**This is a rough draft; v3 has not been released yet.**
+**v3 is currently in beta**
 
 ---
 
