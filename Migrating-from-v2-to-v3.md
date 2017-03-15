@@ -92,4 +92,4 @@ module.exports = function (ctx) {
 }
 ```
 
-More info on `context`: https://github.com/postcss/postcss-cli/tree/develop#context
+More info on `context`: https://github.com/postcss/postcss-cli#context
