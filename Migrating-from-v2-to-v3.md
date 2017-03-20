@@ -1,7 +1,3 @@
-**v3 is currently in beta**
-
----
-
 ## `--use` and input file placement
 
 In v2, if you wanted to process your files with autoprefixer and cssnano, you could do:
