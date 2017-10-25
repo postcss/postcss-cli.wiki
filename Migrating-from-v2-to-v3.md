@@ -43,7 +43,7 @@ Migrating that to v3:
 
 There are two ways to structure your v3 plugins; an array or an object.
 
-**array form**
+#### `{Array}`
 ```js
 module.exports = {
   parser: 'sugarss',
@@ -57,7 +57,7 @@ module.exports = {
 }
 ```
 
-**object form**
+#### `{Object}
 ```js
 module.exports = {
   parser: 'sugarss',
