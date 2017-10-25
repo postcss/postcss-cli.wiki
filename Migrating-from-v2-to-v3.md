@@ -57,7 +57,7 @@ module.exports = {
 }
 ```
 
-#### `{Object}
+#### `{Object}`
 ```js
 module.exports = {
   parser: 'sugarss',
